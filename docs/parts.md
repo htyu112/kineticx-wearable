@@ -6,13 +6,13 @@ Nothing is bought yet. Prices are in USD unless marked CAD, checked December 202
 
 | Part | Qty | Price | Notes |
 |---|---|---|---|
-| LilyGO T-Display-S3 Touch | 1 | $24 to $39, by seller | ESP32-S3 with a 1.9" touchscreen and built-in battery charging. Get the Touch version; the plain T-Display-S3 has no touchscreen. |
+| LilyGO T-Display-S3 Touch, soldered (H589) | 1 | about $13 (LilyGO store) | ESP32-S3 with a 1.9" touchscreen and built-in battery charging. Battery plug is JST-GH 1.25 mm 2-pin. |
 | Adafruit LSM6DSOX + LIS3MDL 9-DoF IMU (#4517) | 1 | $19.95 | Detects when you turn your wrist. |
 | STEMMA QT cable (Adafruit #4210) | 1 | $0.95 | Plugs the IMU into the board's Qwiic port, no soldering. |
 | Passive piezo buzzer | 1 | about $1 | SET and GO beeps. One leg to GPIO1, one to GND. |
-| LiPo battery | 1 | not picked | |
+| LiPo battery | 1 | not picked | Needs a JST-GH 1.25 mm 2-pin plug. |
 
-Subtotal: $46 to $61, plus the battery.
+Subtotal: about $35, plus the battery.
 
 ### Buying the wrist board
 
@@ -28,7 +28,9 @@ Search text:
 LILYGO T-Display-S3 Touch ESP32-S3 1.9 inch soldered
 ```
 
-About $50 CAD on Amazon.ca. LilyGO's own store and its AliExpress store are usually cheaper but slower to ship.
+On LilyGO's store, pick Version **Touch Soldered [H589]**, about $13 USD plus shipping. The $9 default is the non-touch, non-soldered board. Amazon.ca has the Touch version at $42.94 CAD with faster shipping.
+
+LilyGO says to flash it with a USB-A to USB-C cable; some C-to-C cables don't work.
 
 ## Waist unit
 
