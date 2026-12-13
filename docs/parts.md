@@ -1,6 +1,6 @@
 # Parts
 
-Nothing is bought yet. Prices are in USD, checked December 2026.
+Nothing is bought yet. Prices are in USD unless marked CAD, checked December 2026.
 
 ## Wrist unit
 
@@ -13,6 +13,22 @@ Nothing is bought yet. Prices are in USD, checked December 2026.
 | LiPo battery | 1 | not picked | |
 
 Subtotal: $46 to $61, plus the battery.
+
+### Buying the wrist board
+
+The listing must say all three:
+
+1. **T-Display-S3.** Not the T-Display, S3 AMOLED, S3 Long or S3 Pro. Those are different boards, and this firmware won't run on them unchanged.
+2. **Touch.** The plain version has no touchscreen.
+3. **Soldered headers** (sometimes "welded pins"), so the buzzer wires push straight on.
+
+Search text:
+
+```
+LILYGO T-Display-S3 Touch ESP32-S3 1.9 inch soldered
+```
+
+About $50 CAD on Amazon.ca. LilyGO's own store and its AliExpress store are usually cheaper but slower to ship.
 
 ## Waist unit
 
