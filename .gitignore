@@ -1,0 +1,9 @@
+# Build output (PlatformIO downloads and compiled files)
+.pio/
+**/.pio/
+
+# Real WiFi and Supabase values. Copy secrets.h.example to secrets.h.
+**/src/secrets.h
+
+.DS_Store
+.vscode/
