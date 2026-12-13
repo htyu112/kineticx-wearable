@@ -2,11 +2,9 @@
 
 #include <Arduino.h>
 
-// Wire format for the waist unit's BLE IMU notify characteristic. This is a
-// firmware-to-firmware contract, not the Supabase storage schema (that's
-// deferred until real waist-unit data exists) — 28 bytes, fits a negotiated
-// BLE MTU but exceeds the default 23-byte ATT MTU, so real hardware will need
-// an MTU negotiation this struct doesn't handle itself.
+// Wire format for the waist unit's motion data, sent to the wrist as a BLE
+// notification. 28 bytes is more than the default 23-byte ATT MTU, so the
+// connection has to negotiate a larger MTU; this struct doesn't do that itself.
 struct ImuPacket {
   uint32_t seq;
   float accelX, accelY, accelZ; // g

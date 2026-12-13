@@ -1,47 +1,45 @@
 # KineticX Wearable
 
-Sprint-timing wearables you build yourself: a wrist unit with a touchscreen and a waist unit that collects motion data. You buy the parts, flash this firmware, and time your runs.
+Open firmware for a two-piece sprint-training wearable: a wrist unit with a touchscreen and a waist unit with a motion sensor.
 
-**Status:** the wrist firmware builds and its screens render from the real code. No unit has been assembled yet. Parts are picked but not bought. See [docs/test-log.md](docs/test-log.md) for what is and isn't verified.
+The wrist runs the start. You pick a run, it calls ON YOUR MARKS, then SET and GO at random intervals with a beep on each, and times the run in hundredths. The waist unit will carry the motion sensor and send its data to the wrist.
 
-## What it does today
+<p>
+  <img src="docs/images/home.png" width="120" alt="Home screen">
+  <img src="docs/images/marks.png" width="120" alt="On your marks">
+  <img src="docs/images/set.png" width="120" alt="Set">
+  <img src="docs/images/go.png" width="120" alt="Go">
+  <img src="docs/images/clock.png" width="120" alt="Finished time">
+</p>
+<img src="docs/images/picker.png" width="360" alt="Run picker">
 
-- **Start sequence on the wrist:** ON YOUR MARKS, then SET after a random 3.0 to 5.0 s, then GO after a random 1.5 to 2.5 s, with a beep on each.
-- **Clock:** starts at the GO beep and shows hundredths, rounded up per the World Athletics fully automatic timing rule.
-- **Run picker:** turn your wrist sideways to spin a wheel of runs, then turn it upright to start.
-- **Gate stand-in:** until the magnet gates are built, a tap on the screen marks a gate crossing.
+*Rendered from the real firmware with the preview tool in `watch/tools/preview/`.*
 
-## Layout
+## Status
 
-| Unit | Board | Job |
+| Unit | Firmware | Hardware |
 |---|---|---|
-| Wrist (screen) | LilyGO T-Display-S3 Touch + 9-DoF IMU | Start sequence, clock, run picker, display |
-| Waist (hub) | Adafruit ESP32-S3 Feather + 9-DoF IMU | Collects the other sensors and sends one combined stream to the wrist |
-| Second wrist, later elbows and ankles | Seeed XIAO ESP32-C3 + 9-DoF IMU | Motion only, sends to the waist |
+| Wrist | Written and building. Screens, start sequence and clock work in the preview tool. | Parts picked, not bought |
+| Waist | Data format defined. Firmware not started. | Parts picked, not bought |
 
-The waist is the hub so that the screen wrist holds a single Bluetooth connection. Full parts list: [docs/parts.md](docs/parts.md).
+Until the timing gates exist, you stop the clock by tapping the screen.
 
-## Repo
+## Parts
 
-| Folder | Holds |
-|---|---|
-| [watch/](watch/) | Wrist firmware (PlatformIO, Arduino C++, LVGL). Build, flash and wiring steps are in its README. |
-| [docs/decisions.md](docs/decisions.md) | Every design choice and why |
-| [docs/parts.md](docs/parts.md) | Parts list |
-| [docs/test-log.md](docs/test-log.md) | Every test run: expected, actual, pass or fail |
+Wrist and waist together come to about $100 to $115 USD, plus a wrist battery and mounting. The full list is in [docs/parts.md](docs/parts.md).
 
-Waist firmware will go in `waist/` once the parts are in hand.
+## Build the wrist unit
 
-## Build and flash the wrist unit
+See [watch/README.md](watch/README.md).
 
-1. Install [PlatformIO](https://platformio.org/install/cli).
-2. Copy `watch/src/secrets.h.example` to `watch/src/secrets.h` and fill in your WiFi.
-3. From `watch/`, run `pio run -t upload` with the T-Display-S3 plugged in over USB-C.
+## More
 
-Details and troubleshooting: [watch/README.md](watch/README.md).
+- [docs/decisions.md](docs/decisions.md): why it's built this way
+- [docs/test-log.md](docs/test-log.md): every test so far, including the failures
+- [docs/roadmap.md](docs/roadmap.md): what comes after the wrist and waist
 
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE.md). Free to build, use and change for personal, research and educational use. Selling it or using it in a commercial product needs a separate license.
+[PolyForm Noncommercial 1.0.0](LICENSE.md): free to build, use and change for non-commercial use.
 
 Required Notice: Copyright 2026 KineticX (https://github.com/htyu112/kineticx-wearable)
