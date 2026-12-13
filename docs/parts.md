@@ -4,15 +4,18 @@ Nothing is bought yet. Prices are in USD unless marked CAD, checked December 202
 
 ## Wrist unit
 
-| Part | Qty | Price | Notes |
-|---|---|---|---|
-| LilyGO T-Display-S3 Touch, soldered (H589) | 1 | $14.30 + $7.50 shipping to the US = $21.80 (LilyGO store) | ESP32-S3 with a 1.9" touchscreen and built-in battery charging. Battery plug is JST-GH 1.25 mm 2-pin. |
-| Adafruit LSM6DSOX + LIS3MDL 9-DoF IMU (#4517) | 1 | $19.95 | Detects when you turn your wrist. |
-| STEMMA QT cable (Adafruit #4210) | 1 | $0.95 | Plugs the IMU into the board's Qwiic port, no soldering. |
-| Passive piezo buzzer | 1 | about $1 | SET and GO beeps. One leg to GPIO1, one to GND. |
-| LiPo battery | 1 | not picked | Needs a JST-GH 1.25 mm 2-pin plug. |
+| Part | Where | Qty | Price | Notes |
+|---|---|---|---|---|
+| LilyGO T-Display-S3 Touch, soldered (H589) | LilyGO store | 1 | $14.30 + $7.50 shipping = $21.80 | ESP32-S3 with a 1.9" touchscreen and built-in battery charging. Battery plug is JST-GH 1.25 mm 2-pin. |
+| LSM6DSOX + LIS3MDL 9-DoF IMU (#4517) | Adafruit | 1 | $19.95 | Wrist-turn detection, and its magnetometer lets you test magnets before the waist unit exists. |
+| STEMMA QT / Qwiic JST SH 4-Pin Cable, 300 mm (#5384) | Adafruit | 1 | $1.25 | Plugs the IMU into the board's Qwiic port, no soldering. |
+| Piezo Buzzer (#160) | Adafruit | 1 | $1.50 | SET and GO beeps. Not #1536, which can't play two tones. |
+| Premium Female/Female Jumper Wires, 20 x 3" (#1951) | Adafruit | 1 pack | $1.95 | Buzzer to GPIO1 and GND. |
+| USB Type A to Type C Cable, 1 ft (#4473) | Adafruit | 1 | $3.95 | LilyGO says to flash with USB-A to C. |
+| LiPo battery, about 500 mAh | | 1 | not picked | Needs a JST-GH 1.25 mm 2-pin plug. Not needed for desk testing. |
 
-Subtotal: about $44 with the board's shipping, plus the battery.
+Adafruit order: $28.60 + about $6 shipping = about $35.
+Wrist total: about $57 delivered, plus the battery.
 
 ### Buying the wrist board
 
